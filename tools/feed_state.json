@@ -1,1 +1,32 @@
-{}
+{
+ "uk_claims|2026-12-15": {
+  "stage": "preview"
+ },
+ "ppi|2026-12-15": {
+  "stage": "preview"
+ },
+ "uk_cpi|2026-12-16": {
+  "stage": "preview"
+ },
+ "retail|2026-12-16": {
+  "stage": "preview"
+ },
+ "boe|2026-12-17": {
+  "stage": "preview"
+ },
+ "ecb|2026-12-17": {
+  "stage": "preview"
+ },
+ "claims|2026-12-17": {
+  "stage": "preview"
+ },
+ "jp_cpi|2026-12-17": {
+  "stage": "preview"
+ },
+ "boj|2026-12-17": {
+  "stage": "preview"
+ },
+ "uk_retail|2026-12-18": {
+  "stage": "preview"
+ }
+}
