@@ -1,9 +1,11 @@
 {
  "uk_claims|2026-12-15": {
-  "stage": "preview"
+  "stage": "waiting"
  },
  "ppi|2026-12-15": {
-  "stage": "preview"
+  "stage": "result",
+  "result_ts": "2026-12-16T01:54:16.223198+09:00",
+  "detail": "实际-1.8%, 预期-0.1%, 前值0.3%。"
  },
  "uk_cpi|2026-12-16": {
   "stage": "preview"
