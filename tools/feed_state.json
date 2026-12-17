@@ -6,9 +6,7 @@
   "stage": "waiting"
  },
  "claims|2026-12-17": {
-  "stage": "result",
-  "result_ts": "2026-12-17T22:49:33.753525+09:00",
-  "detail": "实际181K, 预期195K, 前值193K。"
+  "stage": "done"
  },
  "jp_cpi|2026-12-17": {
   "stage": "preview"
