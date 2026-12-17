@@ -3,9 +3,7 @@
   "stage": "waiting"
  },
  "retail|2026-12-16": {
-  "stage": "result",
-  "result_ts": "2026-12-17T03:46:23.090373+09:00",
-  "detail": "实际-0.1%, 预期0.0%, 前值0.2%。"
+  "stage": "done"
  },
  "boe|2026-12-17": {
   "stage": "preview"
